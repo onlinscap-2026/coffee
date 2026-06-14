@@ -1,0 +1,99 @@
+/*
+Theme Name: XMushroom Coffee WooCommerce Theme
+Theme URI: https://ai.studio/build
+Author: AI Studio Agent
+Author URI: https://ai.studio/build
+Description: A luxury, high-conversion WooCommerce theme customized for mushroom coffee, wellness apothecary, and functional adaptogens. Features a rich forest-green (#2A4331) color palette, off-white backgrounds, beautiful serif headings, custom Gutenberg blocks, dynamic menus, Elementor compatibility, and seamless mobile responsiveness.
+Version: 1.0.0
+License: GNU GPLv2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: xmushroom
+Tags: e-commerce, custom-logo, custom-menu, featured-images, translation-ready, block-styles, one-column, grid-layout
+*/
+
+/* Core Theme Variables & Color Palette */
+:root {
+    --color-primary: #2A4331;
+    --color-primary-hover: #1E3524;
+    --color-bg-light: #FDFBF7;
+    --color-bg-alt: #F9F7F2;
+    --color-border: #F2EDE4;
+    --color-accent: #D4AF37;
+    --color-text-main: #2D241E;
+    --color-text-muted: #6B7280;
+    --font-serif: "Playfair Display", Georgia, serif;
+    --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Reset and Fallback Normalization */
+body {
+    background-color: var(--color-bg-light);
+    color: var(--color-text-main);
+    font-family: var(--font-sans);
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Accessibility & Utility Classes */
+.screen-reader-text {
+    border: 0;
+    clip: rect(1px, 1px, 1px, 1px);
+    clip-path: inset(50%);
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    padding: 0;
+    position: absolute;
+    width: 1px;
+    word-wrap: normal !important;
+}
+
+/* Typography styles */
+h1, h2, h3, h4, .font-serif-theme {
+    font-family: var(--font-serif);
+    font-weight: 600;
+    color: var(--color-text-main);
+    letter-spacing: -0.02em;
+}
+
+/* Gutenberg Editor Compatibility Styles */
+.alignwide {
+    margin-left: -80px;
+    margin-right: -80px;
+    max-width: 1240px;
+}
+.alignfull {
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
+    width: 100vw;
+    max-width: 100vw;
+}
+
+/* WooCommerce Overrides to match theme design */
+.woocommerce span.onsale {
+    background-color: var(--color-accent) !important;
+    color: #fff !important;
+}
+.woocommerce a.button.alt, .woocommerce button.button.alt, .woocommerce input.button.alt, .woocommerce #respond input#submit.alt {
+    background-color: var(--color-primary) !important;
+}
+.woocommerce a.button.alt:hover, .woocommerce button.button.alt:hover, .woocommerce input.button.alt:hover, .woocommerce #respond input#submit.alt:hover {
+    background-color: var(--color-primary-hover) !important;
+}
+.woocommerce-Price-amount {
+    color: var(--color-primary) !important;
+    font-weight: bold;
+}
+.woocommerce nav.woocommerce-pagination ul li span.current {
+    background: var(--color-primary) !important;
+}
+
+/* Mobile Responsiveness helpers */
+@media (max-width: 768px) {
+    .alignwide {
+        margin-left: 0;
+        margin-right: 0;
+    }
+}
